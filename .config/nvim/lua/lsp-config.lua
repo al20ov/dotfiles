@@ -47,3 +47,14 @@ vim.lsp.enable('zls')
 
 -- Bash
 vim.lsp.enable('bashls')
+
+-- Astro
+-- npm i -g @astrojs/language-server
+--
+-- I'm not 100% sure but it looks like typescript needs to be installed as a dev dependency for this to work?
+-- I got it to work by running `npm i --save-dev typescript@~6` in one of my projects though.
+vim.lsp.enable('astro')
+
+-- TailwindCSS
+-- npm i -g @tailwindcss/language-server
+vim.lsp.enable('tailwindcss')
