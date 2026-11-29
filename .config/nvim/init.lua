@@ -73,6 +73,16 @@ require('lualine').setup({
         theme = 'auto',
         component_separators = '',
         section_separators = '',
+    },
+    sections = {
+        lualine_a = {
+            {
+                'mode',
+                fmt = function(str)
+                    return str:sub(1, 3)
+                end,
+            }
+        }
     }
 })
 vim.o.cmdheight = 0
