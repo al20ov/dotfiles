@@ -71,8 +71,8 @@ vim.cmd.colorscheme('sonokai')
 require('lualine').setup({
     options = {
         theme = 'auto',
-        component_separators = { left = '', right = '' },
-        section_separators = { left = '', right = '' },
+        component_separators = '',
+        section_separators = '',
     }
 })
 vim.o.cmdheight = 0
