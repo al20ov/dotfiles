@@ -21,6 +21,8 @@ vim.opt.signcolumn = 'yes'
 
 vim.opt.scrolloff = 8
 
+vim.opt.clipboard = 'unnamedplus' -- make sure wl-clipboard is installed
+
 -- set leader key to space
 vim.g.mapleader = ' '
 
