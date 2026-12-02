@@ -95,6 +95,7 @@ local builtin = require('telescope.builtin')
 vim.keymap.set('n', '<Leader>ff', builtin.find_files, { desc = 'Telescope find files' })
 vim.keymap.set('n', '<Leader>fg', builtin.live_grep, { desc = 'Telescope live grep' })
 vim.keymap.set('n', '<Leader>d', vim.diagnostic.open_float, { desc = 'Open diagnostic float' })
+vim.keymap.set('n', '<Leader>k', vim.lsp.buf.hover, { desc = 'Open hover popup' })
 -- END telescope keybinds
 
 -- completion config
