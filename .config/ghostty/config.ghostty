@@ -43,10 +43,11 @@ keybind = ctrl+p>x=close_surface
 
 keybind = ctrl+p>f=toggle_split_zoom
 
-keybind = ctrl+shift+h=resize_split:left,100
-keybind = ctrl+shift+j=resize_split:down,100
-keybind = ctrl+shift+k=resize_split:up,100
-keybind = ctrl+shift+l=resize_split:right,100
+# 80 horizontally and 45 vertically because 80/16*9=45 (makes sense for 16:9 displays)
+keybind = ctrl+shift+h=resize_split:left,80
+keybind = ctrl+shift+j=resize_split:down,45
+keybind = ctrl+shift+k=resize_split:up,45
+keybind = ctrl+shift+l=resize_split:right,80
 
 keybind = ctrl+shift+equal=equalize_splits
 
