@@ -48,6 +48,9 @@ vim.pack.add({
         version = 'v1.10.2'
     },
 
+    -- oil.nvim
+    'https://github.com/stevearc/oil.nvim',
+
     -- telescope
     'https://github.com/nvim-tree/nvim-web-devicons',
     'https://github.com/nvim-lua/plenary.nvim',
@@ -55,6 +58,7 @@ vim.pack.add({
     'https://github.com/nvim-telescope/telescope.nvim',
 })
 
+require('oil').setup()
 require('ibl').setup()
 require('mini.pairs').setup()
 
