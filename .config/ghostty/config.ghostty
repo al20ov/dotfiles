@@ -4,6 +4,7 @@
 
 ## Appearance
 font-family = "Cascadia Mono"
+font-size = 10
 
 window-padding-x = 5
 window-padding-y = 5
@@ -14,6 +15,8 @@ theme = "iglass Dark"
 
 shell-integration-features = no-cursor
 cursor-style = block
+
+adjust-cell-height = 10%
 
 ## Behavior
 gtk-tabs-location = bottom
