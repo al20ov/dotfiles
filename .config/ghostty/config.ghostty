@@ -4,6 +4,7 @@
 
 ## Appearance
 font-family = "Cascadia Mono"
+font-family = "Apple Color Emoji"
 font-size = 10
 
 window-padding-x = 5
