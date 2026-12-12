@@ -30,6 +30,9 @@ vim.pack.add({
     -- lspconfig
     'https://github.com/neovim/nvim-lspconfig',
 
+    -- gitsigns (git status in gutter)
+    'https://github.com/lewis6991/gitsigns.nvim',
+
     -- indentation lines
     'https://github.com/lukas-reineke/indent-blankline.nvim',
 
@@ -58,6 +61,7 @@ vim.pack.add({
     'https://github.com/nvim-telescope/telescope.nvim',
 })
 
+require('gitsigns').setup()
 require('oil').setup()
 require('ibl').setup()
 require('mini.pairs').setup()
